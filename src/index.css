@@ -30,9 +30,9 @@
     --color-n-13: #6C7275;
 
     /* 2. 字体 (fontFamily) */
-    --font-sans: var(--font-sora), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-    --font-code: var(--font-code);
-    --font-grotesk: var(--font-grotesk);
+    --font-sans: "Sora", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --font-code: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --font-grotesk: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 
     /* 3. 字间距 (letterSpacing) */
     --tracking-tagline: 0.15em;
@@ -59,9 +59,6 @@
 
 
 :root {
-    --font-sora: "Sora", sans-serif;
-    --font-code: "Source Code Pro", monospace;
-    --font-grotesk: "Space Grotesk", sans-serif;
     color-scheme: dark;
 }
 
@@ -90,10 +87,6 @@
 
 /* 8. 原 addComponents 转换 */
 @layer components {
-    .container {
-        @apply max-w-[77.5rem] mx-auto px-5 md:px-10 lg:px-15 xl:max-w-[87.5rem];
-    }
-
     .h1 {
         @apply font-semibold text-[2.5rem] leading-[3.25rem] md:text-[2.75rem] md:leading-[3.75rem] lg:text-[3.25rem] lg:leading-[4.0625rem] xl:text-[3.75rem] xl:leading-[4.5rem];
     }
@@ -146,4 +139,8 @@
 /* 9. 原 addUtilities 转换 */
 @utility tap-highlight-color {
     -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+@utility container {
+    @apply max-w-[77.5rem] mx-auto px-5 md:px-10 lg:px-15 xl:max-w-[87.5rem];
 }
