@@ -21,5 +21,6 @@
   "[svg]": {
     "editor.defaultFormatter": "jock.svg"
   },
-  "files.autoSave": "afterDelay"
+  "files.autoSave": "afterDelay",    "editor.wordWrap": "on"
+
 }
